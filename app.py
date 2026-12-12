@@ -90,7 +90,7 @@ def recommend(movie):
 
 
 # HEADER
-st.title("🎬 CineMatch")
+st.title("🎬 Movie Recommendation System")
 st.subheader("Find your next favourite movie!")
 
 st.write(
